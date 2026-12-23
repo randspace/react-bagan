@@ -8,9 +8,9 @@
   "files": [
     "dist"
   ],
-  "repository": "https://github.com/andraantariksa/react-bagan",
-  "bugs": "https://github.com/andraantariksa/react-bagan/issues",
-  "author": "Andra Antariksa <andra.antariksa[at]gmail.com>",
+  "repository": "https://github.com/randspace0/react-bagan",
+  "bugs": "https://github.com/randspace0/react-bagan/issues",
+  "author": "randspace0 <randspace0[at]gmail.com>",
   "license": "MIT",
   "keywords": [
     "react-component",
