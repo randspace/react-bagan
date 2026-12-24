@@ -8,8 +8,8 @@
   "files": [
     "dist"
   ],
-  "repository": "https://github.com/randspace0/react-bagan",
-  "bugs": "https://github.com/randspace0/react-bagan/issues",
+  "repository": "https://github.com/randspace/react-bagan",
+  "bugs": "https://github.com/randspace/react-bagan/issues",
   "author": "randspace <randspace[at]gmail.com>",
   "license": "MIT",
   "keywords": [
